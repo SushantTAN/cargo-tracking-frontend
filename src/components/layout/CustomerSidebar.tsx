@@ -91,7 +91,28 @@ export function CustomerSidebar() {
 
   return (
     <>
-      <div className="md:hidden sticky top-0 z-30 border-b bg-card">
+      {/* <div className="md:hidden sticky top-0 z-30 border-b bg-card">
+        <div className="flex items-center justify-between px-4 h-14">
+          <Link href="/" className="flex items-center gap-2">
+            <div className="bg-brand-gradient p-1.5 rounded-md">
+              <Package2 className="h-4 w-4 text-white" />
+            </div>
+            <span className="font-display font-bold">Cargo Tracker</span>
+          </Link>
+          <Button
+            variant="ghost"
+            size="sm"
+            onClick={() => setMobileOpen(true)}
+            aria-label="Open menu"
+            data-testid="mobile-menu-button"
+          >
+            <Menu className="h-5 w-5 mr-1" />
+            Menu
+          </Button>
+        </div>
+      </div> */}
+
+      <div className="hidden sticky top-0 z-30 border-b bg-card">
         <div className="flex items-center justify-between px-4 h-14">
           <Link href="/" className="flex items-center gap-2">
             <div className="bg-brand-gradient p-1.5 rounded-md">

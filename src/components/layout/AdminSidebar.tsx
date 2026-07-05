@@ -106,7 +106,7 @@ export function AdminSidebar() {
   return (
     <>
       {/* Mobile top bar */}
-      <div className="md:hidden sticky top-0 z-30 border-b bg-card">
+      <div className="hidden sticky top-0 z-30 border-b bg-card">
         <div className="flex items-center justify-between px-4 h-14">
           <Link href="/" className="flex items-center gap-2">
             <div className="bg-brand-gradient p-1.5 rounded-md">

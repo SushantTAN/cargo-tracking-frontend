@@ -109,7 +109,7 @@ function SettingsContent() {
           <CardDescription>Choose your preferred color theme</CardDescription>
         </CardHeader>
         <CardContent data-testid="settings-appearance-section">
-          <div className="flex items-center justify-between gap-4 p-4 border rounded-lg">
+          <div className="flex flex-col md:flex-row items-center justify-between gap-4 p-4 border rounded-lg">
             <div className="flex items-center gap-3">
               {theme === "dark" ? <Moon className="h-5 w-5" /> : <Sun className="h-5 w-5" />}
               <div>
