@@ -44,6 +44,8 @@ function NewCargoForm() {
   const { data: users } = useAllUsers();
   const createMutation = useCreateCargo();
   const customerIdValue = watch("customerId");
+  const entryDateValue = watch("entryDate");
+
   const today = new Date().toISOString().slice(0, 10);
 
   // Track which fields were auto-filled from customer so we don't clobber user edits.
@@ -282,7 +284,7 @@ function NewCargoForm() {
               <div className="space-y-2">
                 <label className="text-sm font-medium leading-none">Entry date (optional)</label>
                 <DatePicker
-                  value={undefined}
+                  value={entryDateValue?.toLocaleDateString()}
                   onChange={(iso) => setValue("entryDate", iso ? new Date(iso) : undefined as any)}
                   max={today}
                   testId="cargo-entry-date"
@@ -305,6 +307,12 @@ function NewCargoForm() {
               </Button>
               <Button type="button" variant="outline" onClick={() => router.push("/admin/cargo")}>
                 Cancel
+              </Button>
+
+              <Button type="button" variant="outline" onClick={() => {
+                toast("success", "Cargo created successfully");
+              }}>
+                Test
               </Button>
             </div>
           </form>
